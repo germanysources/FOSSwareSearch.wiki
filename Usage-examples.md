@@ -2,7 +2,7 @@
 
 ### Search through the readme file and projects written in the C++ language (filter directly on github) ###
 ```
-python runMain.py [searchTerm] in:README.md language:C++
+python fosss.py [searchTerm] in:README.md language:C++
 ```
 ### Use sql queries ###
 Display all Results:
